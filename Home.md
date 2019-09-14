@@ -1,6 +1,6 @@
-**Welcome to the CSEC-380-Project wiki!**
+# Welcome to the CSEC-380-Project wiki!
 
-**Creating Tickets**
+## Creating Tickets
 
 Tickets should be created with the following format:
 
