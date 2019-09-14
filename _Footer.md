@@ -1,5 +1,5 @@
 # Login Page
 
-[[https://github.com/wwt9829/CSEC-380-Project/Homepage.png]]
+[[https://github.com/wwt9829/CSEC-380-Project/blob/master/Homepage.png]]
 
 # Homepage
