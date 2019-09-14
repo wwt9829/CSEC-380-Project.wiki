@@ -1,1 +1,1 @@
-Network topology goes here
+![Network Topology: A client connects to the internet, the internet connects to the web server front end, this connects to both the user info database and the video metadata database](https://github.com/wwt9829/CSEC-380-Project/blob/master/documentation/network_topology.png)
