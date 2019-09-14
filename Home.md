@@ -1,4 +1,4 @@
-# Welcome to the CSEC-380-Project wiki!
+# Welcome to the ChaimTube wiki!
 
 ## Creating Tickets
 
