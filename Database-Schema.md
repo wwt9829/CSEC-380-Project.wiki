@@ -1,1 +1,1 @@
-Database schemas go here
+![Database Schema for the project](https://github.com/wwt9829/CSEC-380-Project/blob/master/documentation/database_schema.png)
