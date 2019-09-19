@@ -1,1 +1,1 @@
-Use cases and diagrams go here
+[[https://github.com/wwt9829/CSEC-380-Project/blob/master/documentation/use_cases.png]]
