@@ -6,7 +6,12 @@
 
   Each activity in the writeup is one GitHub project. The writeup was created in a logical order (document program, design program, implement vulnerabilities in program) by an experienced web application developer, and we see no need to deviate from this plan currently.
 
-  **(insert security ramifications)**
+  * _Following are several security ramifications that we will keep in mind when creating the rest of our project._
+  * **User authentication** - Authenticating users in a secure manner is very important. If not done properly, our web application could store passwords in plaintext, be vulnerable to cookie or session hijacking (if cookies are used), or implement client-side authentication.
+  * **File processing** - Ensuring that only videos are uploaded is another concern. An attacker could possibly format malicious code with the header or file extension used by a video and upload it to our application to be processed. If we are unable to detect and prevent this, our server could be put under an attacker's control.
+  * **Web server security** - We will also need to configure the web server securely, as users on the internet will have access to it. This includes checking for problems such as file inclusion vulnerabilities, unsafe evaluations, and ensuring our web app is using the latest version of the web server.
+  * **User input** - Users will interact with our application in both expected and unexpected ways. Our project will need to properly handle user input and ensure that a malicious user cannot send our web server commands via inputs.
+  * **GitHub** - Putting our program design documentation and code on GitHub will make it easier for an attacker to find and exploit vulnerabilities, but it will also make it easier for us to identify vulnerabilities and collaborate with others to fix them.
 
 * **How did you choose to break down your Epic into various issues (tasks)?**
 
