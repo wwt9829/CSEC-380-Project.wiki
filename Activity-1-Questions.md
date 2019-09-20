@@ -6,10 +6,7 @@
 
   Each activity in the writeup is one project. The writeup was created in a logical order (document program, design program, implement vulnerabilities in program) by an experienced web application developer, and we see no need to deviate from this plan currently.
 
-  Following are several security methods that we will implement in our application (with the exception of implementing the required security vulnerabilities):
-  * **HTTPS (TLS 1.2)** - We chose to use an encrypted connected to communicate between client web browsers and the web server. This will prevent an attacker from sniffing unencrypted packets to discover a user's password. 
-  * **Password hashing and salting** - We chose to hash and salt our passwords to prevent storing the password in plain text in the database in the event of a data breach. We chose to salt as well as hash the password to prevent rainbow table attacks.
-  * **Input sanitization** - We will ensure to sanitize our inputs for any operations performed in the browser address bar or in a user input field, to ensure arbitrary code is not executed on the server.
+  **(insert security ramifications)**
 
 * How did you choose to break down your Epic into various issues (tasks)?
 
