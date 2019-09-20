@@ -25,12 +25,3 @@ writing unit tests. Each team member was then assigned two to three tasks depend
 * **How do you ensure that after each issue/milestone that security has been verified? How would you identify such issues in an ideal environment?**
 
   In addition to writing unit tests to check for desired operations and check against undesired operations (such as vulnerabilities introduced inadvertently), we will use [Codacy](app.codacy.com/manual/wwt9829/CSEC-380-Project) to provide additional code coverage, security, and style tests.
-
-* **What Web Application security mechanisms are involved in your topology? What security mechanisms would ideally be involved?**
-
-  At this moment in time, one of the security mechanisms in our topology is the hashing of a user's password within the User Info Database. Some additional security mechanisms that could prove useful would be a network intrusion detection system, packet filtering, and antivirus software of some sort installed on the server.
-
-
-* **What testing framework did you choose and why?**
-
-  The testing framework chosen for this project is TravisCI. We chose this due to it ability to integrate directly to our GitHub repository, allowing us to test features as they are merged to the repository.
