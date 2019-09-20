@@ -1,1 +1,1 @@
-State-diagrams go here
+![State Diagram of ChaimTube](https://github.com/wwt9829/CSEC-380-Project/blob/master/documentation/state_diagram.png)
