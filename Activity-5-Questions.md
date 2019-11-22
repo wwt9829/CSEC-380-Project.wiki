@@ -4,3 +4,5 @@
   + Re-implement the salt 
   + Do not send an error message to the wrongpassword.html page
 + What are the limitations, if any that, of the SQL Injection issues you’ve included? 
+  + A malicious hacker would not be able to directly log in using OR '1'='1
+  + For blind injection, the hacker will not be able to see if their username or password is incorrect. 
