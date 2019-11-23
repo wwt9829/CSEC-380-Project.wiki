@@ -14,7 +14,7 @@ Our application assigns a random 128-bit session ID to the user when they sign i
 
 - **How do you ensure that if your database gets stolen passwords aren’t exposed?**
 
-The passwords stored in our database are salted with a random 16-bit salt and then encrypted using SHA-256.
+The passwords stored in our database are salted with a random 16-bit salt and then encrypted using SHA-256. The hashing protects against our users' passwords being exposed, while the salt helps break common rainbow-table attacks.
 
 - **How do you prevent password brute force?**
 
