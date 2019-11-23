@@ -2,6 +2,8 @@
 
 ## Creating Tickets
 
+Ticket titles should be an action that can be taken.
+
 Tickets should be created with the following format:
 
 ``**User Story**``
